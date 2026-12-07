@@ -1,4 +1,4 @@
-name: ci 
+name: yachiyo 
 on:
   push:
     branches:
