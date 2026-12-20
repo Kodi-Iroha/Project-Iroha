@@ -1,4 +1,27 @@
-site_name: My Docs
-site_url: https://kodi-iroha.github.io/Project-Iroha
+site_name: Project Iroha
+site_url: https://kodi-iroha.github.io/Project-Iroha/
 theme:
   name: material
+  custom_dir: backend
+  language: en
+  features:
+    - search.suggest
+
+extra:
+  alternate:
+    - name: English
+      link: /Project-Iroha/
+      lang: en
+    - name: 繁體中文
+      link: /Project-Iroha/zh-Hant/
+      lang: zh-Hant
+
+extra_javascript:
+  - javascripts\seperate_lang.js
+
+nav:
+  - English:
+      - Home: index.md
+      - Test: test.md
+  - 繁體中文:
+      - 首頁: zh-Hant/index.md
